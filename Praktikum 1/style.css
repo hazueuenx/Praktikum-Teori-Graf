@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+#controls {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+#sequence-input {
+  flex: 1;
+}
+
+#sequence-bar {
+  position: fixed;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+  text-align: center;
+  white-space: pre-line;
+  pointer-events: none;
+}
+
+svg {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  cursor: grab;
+  user-select: none;
+}
+
+svg.dragging {
+  cursor: grabbing;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LMIS Graph</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form id="controls">
+    <input id="sequence-input" type="text" placeholder="Enter number(s) (e.g. 4, 1, 13, 7)">
+    <select id="delimiter-select" title="Delimiter">
+      <option value=",">Comma (,)</option>
+      <option value=" ">Space ( )</option>
+      <option value=";">Semicolon (;)</option>
+      <option value="|">Pipe (|)</option>
+    </select>
+    <button type="submit">Add</button>
+    <button type="button" id="clear-btn">Clear</button>
+  </form>
+
+  <svg id="graph"></svg>
+
+  <div id="sequence-bar">[]</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
